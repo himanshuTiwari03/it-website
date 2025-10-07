@@ -464,7 +464,7 @@ function Footer() {
         <div>
           <a href="#" className="flex items-center gap-2" aria-label="Homepage">
             <img src="/images/brand-mark.jpg" alt="" className="h-7 w-7" />
-            <span className="text-lg font-semibold text-white">YourStudio</span>
+            <span className="text-lg font-semibold text-white">InfintixAi</span>
           </a>
           <p className="mt-4 text-sm leading-relaxed text-gray-400">
             A digital product studio crafting reliable, high-quality experiences for web and mobile.
@@ -523,9 +523,9 @@ function Footer() {
         <div>
           <h4 className="text-sm font-semibold text-white">Contact</h4>
           <ul className="mt-4 space-y-2">
-            <li className="text-sm text-gray-400">hello@yourstudio.com</li>
+            <li className="text-sm text-gray-400">info@infinitixai.net</li>
             <li className="text-sm text-gray-400">+1 (555) 123‑4567</li>
-            <li className="text-sm text-gray-400">San Francisco, CA</li>
+            <li className="text-sm text-gray-400">Surat, Gujarat</li>
           </ul>
           <a
             href="#"
@@ -537,7 +537,7 @@ function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-6xl px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-gray-400">© {new Date().getFullYear()} YourStudio. All rights reserved.</p>
+          <p className="text-xs text-gray-400">© {new Date().getFullYear()} InfintixAi. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <a href="#" className="text-xs text-gray-400 hover:text-white">
               Privacy

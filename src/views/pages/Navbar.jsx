@@ -198,7 +198,7 @@ export default function Navbar() {
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#0f2e5d] text-white font-bold">
               D
             </span>
-            <span className="text-sm font-semibold text-slate-900">Demo</span>
+            <span className="text-sm font-semibold text-slate-900">InfintixAi</span>
           </a>
           <button
             aria-label="Close"
@@ -301,8 +301,8 @@ export default function Navbar() {
                   D
                 </span>
                 <span className="hidden sm:flex flex-col leading-tight">
-                  <span className="text-slate-900 font-semibold">Demo</span>
-                  <span className="text-slate-500 text-xs">We make a difference.</span>
+                  <span className="text-slate-900 font-semibold">InfintixAi</span>
+                  {/* <span className="text-slate-500 text-xs">We make a difference.</span> */}
                 </span>
               </a>
 
