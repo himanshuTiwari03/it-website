@@ -124,9 +124,9 @@ return (
       {/* Stats row with frosted cards */}
       <div className="mt-10 sm:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {[
-          { value: "300+", lines: ["Projects Completed"] },
-          { value: "150+", lines: ["Expert Team", "Members"] },
-          { value: "12+", lines: ["Years Of", "Experience"] },
+          { value: "20+", lines: ["Projects Completed"] },
+          { value: "10+", lines: ["Expert Team", "Members"] },
+          { value: "10+", lines: ["Years Of", "Experience"] },
           { value: "100%", lines: ["Guaranteed", "Satisfaction"] },
         ].map((item) => (
           <div
@@ -463,7 +463,7 @@ function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-12 grid md:grid-cols-4 gap-10">
         <div>
           <a href="#" className="flex items-center gap-2" aria-label="Homepage">
-            <img src="/images/brand-mark.jpg" alt="" className="h-7 w-7" />
+            <img src="/logo3.png" alt="" className="h-8 w-10" />
             <span className="text-lg font-semibold text-white">InfintixAi</span>
           </a>
           <p className="mt-4 text-sm leading-relaxed text-gray-400">
@@ -561,7 +561,7 @@ export default function Home() {
       {/* <Header /> */}
       <Navbar />
       <Hero />
-      <LogoStrip />
+      {/* <LogoStrip /> */}
       <Services />
       {/* <Solutions /> */}
       <Process />

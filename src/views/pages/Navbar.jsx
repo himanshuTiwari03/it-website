@@ -297,11 +297,12 @@ export default function Navbar() {
             {/* Left: Logo + AI badge */}
             <div className="flex items-center gap-3">
               <a href="/" className="flex items-center gap-2" aria-label="Home">
-                <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#0f2e5d] text-white font-bold">
+                {/* <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#0f2e5d] text-white font-bold">
                   D
-                </span>
+                </span> */}
+                <img src="/logo1.png" alt="" width={180} height={100}/>
                 <span className="hidden sm:flex flex-col leading-tight">
-                  <span className="text-slate-900 font-semibold">InfintixAi</span>
+                  {/* <span className="text-slate-900 font-semibold">InfintixAi</span> */}
                   {/* <span className="text-slate-500 text-xs">We make a difference.</span> */}
                 </span>
               </a>
