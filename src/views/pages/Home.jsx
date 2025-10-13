@@ -524,7 +524,7 @@ function Footer() {
           <h4 className="text-sm font-semibold text-white">Contact</h4>
           <ul className="mt-4 space-y-2">
             <li className="text-sm text-gray-400">info@infinitixai.net</li>
-            <li className="text-sm text-gray-400">+1 (555) 123‑4567</li>
+            <li className="text-sm text-gray-400">+91 9737774448</li>
             <li className="text-sm text-gray-400">Surat, Gujarat</li>
           </ul>
           <a
